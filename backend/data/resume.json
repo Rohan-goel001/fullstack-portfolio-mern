@@ -1,0 +1,74 @@
+{
+  "name": "Rohan Goel",
+  "title": "Full Stack Developer (MERN) | B.Tech CSE Student",
+
+  "about": "B.Tech Computer Science student with a strong interest in full stack web development. Skilled in building responsive web applications using the MERN stack. Continuously learning and improving through hands-on projects.",
+
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science Engineering",
+      "college": "G.N. Group of Institutes",
+      "year": "2023 - 2027"
+    }
+  ],
+
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "MongoDB",
+    "GitHub",
+    "C Programming",
+    "Java (Basic)",
+    "Python (Basic)"
+  ],
+
+  "projects": [
+    {
+      "name": "Portfolio Website",
+      "description": "A full stack MERN portfolio project to showcase skills and projects.",
+      "link": "https://github.com/Rohan-goel001"
+    },
+    {
+      "name": "Student Management App",
+      "description": "A basic app to manage student data using JavaScript.",
+      "link": "https://github.com/Rohan-goel001/day1-student-management-app"
+    }
+  ],
+
+  "experience": [
+    {
+      "role": "Self Learning & Projects",
+      "company": "Personal Work",
+      "duration": "2024 - Present",
+      "details": "Building multiple frontend and MERN stack projects to strengthen development skills."
+    }
+  ],
+
+  "certificates": [
+    {
+      "name": "Currently Learning Full Stack Development",
+      "issuer": "Self Learning",
+      "year": "2025"
+    }
+  ],
+
+  "achievements": [
+    "Participated in college-level competitions",
+    "Built multiple web development projects",
+    "Actively learning MERN stack development"
+  ],
+
+  "contact": {
+    "email": "rohangoel272@gmail.com",
+    "location": "India",
+    "phone": "+91 7906264868"
+  },
+
+  "links": {
+    "github": "https://github.com/Rohan-goel001",
+    "linkedin": "https://linkedin.com/"
+  }
+}

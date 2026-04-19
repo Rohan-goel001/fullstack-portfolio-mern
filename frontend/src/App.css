@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #020617;
+  color: white;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 30%;
+  background: linear-gradient(180deg, #0f172a, #020617);
+  padding: 30px;
+  border-right: 1px solid #1e293b;
+}
+
+.sidebar h1 {
+  margin-bottom: 5px;
+}
+
+.sidebar h3 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+.sidebar h2 {
+  margin-top: 25px;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 5px;
+}
+
+.sidebar p {
+  font-size: 14px;
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  background: #38bdf8;
+  color: black;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* Links */
+.sidebar a {
+  display: block;
+  color: #38bdf8;
+  margin: 5px 0;
+  text-decoration: none;
+}
+
+/* Main content */
+.main {
+  width: 70%;
+  padding: 30px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  border-bottom: 1px solid #334155;
+  padding-bottom: 5px;
+}
+
+/* Cards */
+.card {
+  background: #0f172a;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border-left: 4px solid #38bdf8;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Smooth transitions everywhere */
+* {
+  transition: all 0.3s ease;
+}
+
+/* Section animation */
+section {
+  margin-bottom: 40px;
+  animation: fadeIn 0.8s ease;
+}
+
+/* Cards hover glow */
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+/* Sidebar glow */
+.sidebar {
+  box-shadow: 5px 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Skill hover */
+.skills span:hover {
+  background: #0ea5e9;
+  transform: scale(1.1);
+}
+
+/* Links hover */
+a:hover {
+  color: #0ea5e9;
+  text-decoration: underline;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* PROFILE IMAGE */
+.profile {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+  margin-bottom: 10px;
+}
+
+/* GRADIENT TEXT */
+.gradient-text {
+  background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* GLASS EFFECT CARDS */
+.card {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+/* SECTION SPACING */
+section {
+  margin-bottom: 50px;
+}
+
+/* HOVER ENHANCEMENT */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.4);
+}
+
+/* SCROLL SMOOTH */
+html {
+  scroll-behavior: smooth;
+}
